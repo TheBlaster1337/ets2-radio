@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : _nameless.2a3.354b.f250 {
- stream_data: 32
+ stream_data: 31
  stream_data[0]: "http://radio.audiomastering.lt:8000/hq|Audiomastering.lt|Sim radio|LT|320|0"
  stream_data[1]: "http://netradio.ziniur.lt/easyfm.mp3|Easy FM|Jazz|LT|256|0"
  stream_data[2]: "https://127.0.0.1:8080/European%20Hit%20Radio|European Hit Radio|Sim radio|LT|192|0"
